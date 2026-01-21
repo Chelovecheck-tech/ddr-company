@@ -13,10 +13,10 @@ ALLOWED_HOSTS = [
     "localhost",
     "127.0.0.1",
     ".railway.app",
-    "hfs-backend-production.up.railway.app",
-    "www.nbb.kg",
-    "nbb.kg",
-    "api.nbb.kg",
+    "https://web-production-b4dad.up.railway.app",
+    "www.ddr-company.kg",
+    "ddr-company.kg",
+    "api.ddr-company.kg",
 ]
 
 # -------------------
@@ -121,18 +121,18 @@ CORS-настройки для production:
 """
 CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOWED_ORIGINS = [
-    "https://www.nbb.kg",
-    "https://nbb.kg",
-    "https://api.nbb.kg",
+    "https://www.ddr-company.kg",
+    "https://ddr-company.kg",
+    "https://api.ddr-company.kg",
     "https://yourproject.vercel.app",
     
 ]
 CORS_ALLOW_CREDENTIALS = True
 CSRF_TRUSTED_ORIGINS = [
-    "https://hfs-backend-production.up.railway.app",
-    "https://www.nbb.kg",
-    "https://nbb.kg",
-    "https://api.nbb.kg",
+    "https://web-production-b4dad.up.railway.app",
+    "https://www.ddr-company.kg",
+    "https://ddr-company.kg",
+    "https://api.ddr-company.kg",
 ]
 
 # -------------------
