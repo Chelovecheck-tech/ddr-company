@@ -119,7 +119,7 @@ MEDIA_URL = "/media/"
 CORS-настройки для production:
 - Разрешены только ваши рабочие домены
 """
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_ALL_ORIGINS = False
 CORS_ALLOWED_ORIGINS = [
     "https://www.ddr-company.kg",
     "https://ddr-company.kg",
